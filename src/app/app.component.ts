@@ -1,7 +1,6 @@
 import { Component } from '@angular/core';
 import { MenuController } from '@ionic/angular';
 
-
 @Component({
   selector: 'app-root',
   templateUrl: 'app.component.html',
@@ -9,7 +8,7 @@ import { MenuController } from '@ionic/angular';
   standalone: false,
 })
 export class AppComponent {
-  
+
   /**
    * Konstruktor für Dependency Injection.
    */
@@ -23,5 +22,4 @@ export class AppComponent {
 
     this.menuController.close();
   }
-
 }

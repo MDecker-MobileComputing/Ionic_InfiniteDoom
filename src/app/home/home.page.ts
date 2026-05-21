@@ -2,7 +2,7 @@ import { Component } from '@angular/core';
 
 import { InfiniteScrollCustomEvent } from '@ionic/angular';
 
-import { NachrichtenService } from '../nachrichten.service';
+import { NachrichtenService } from '../nachrichten-service';
 
 
 @Component({
@@ -59,8 +59,7 @@ export class HomePage {
 
     this.nachrichtenErzeugen();
 
-    setTimeout( () => { event.target.complete(); }, 
+    setTimeout( () => { event.target.complete(); },
                 wartezeitMillisekunden ) ;
   }
-
 }

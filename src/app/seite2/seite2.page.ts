@@ -1,6 +1,6 @@
 import { Component, OnInit } from '@angular/core';
 
-import { NachrichtenService } from '../nachrichten.service';
+import { NachrichtenService } from '../nachrichten-service';
 
 
 @Component({
@@ -14,7 +14,7 @@ export class Seite2Page implements OnInit {
   /** Array mit schlechten Nachrichten */
   public nachrichtenArray: string[] = [];
 
-  /** 
+  /**
    * Während dieses Flag `true` ist ist die Fortschrittsanzeige für das Laden sichtbar und
    * der Button zum Laden weiterer Nachrichten ist deaktiviert.
    */
@@ -48,10 +48,10 @@ export class Seite2Page implements OnInit {
 
     this.ladespinnerAnzeigen = true;
 
-    setTimeout( () => { 
-      this.nachrichtenErzeugen(); 
+    setTimeout( () => {
+      this.nachrichtenErzeugen();
       this.ladespinnerAnzeigen = false;
-    }, wartezeitMillisekunden ) ;    
+    }, wartezeitMillisekunden ) ;
   }
 
 
@@ -63,6 +63,4 @@ export class Seite2Page implements OnInit {
     const neueNachrichten = this.nachrichtenService.erzeugeNachrichten( 15 );
     this.nachrichtenArray.push( ... neueNachrichten ); // Spread-Operator
   }
-
-
 }
