@@ -74,7 +74,7 @@ export class NachrichtenService {
                              "Finanzkrise",
                              "Gasexplosion",
                              "Gewaltserie",
-                             "Geflügerpest",
+                             "Geflügelpest",
                              "Großbrand",
                              "Großschadenslage",
                              "Hausbesetzung",

@@ -88,7 +88,7 @@ var _NachrichtenService = class _NachrichtenService {
       "Finanzkrise",
       "Gasexplosion",
       "Gewaltserie",
-      "Gefl\xFCgerpest",
+      "Gefl\xFCgelpest",
       "Gro\xDFbrand",
       "Gro\xDFschadenslage",
       "Hausbesetzung",
@@ -421,5 +421,5 @@ var HomePageModule = _HomePageModule;
 export {
   HomePageModule
 };
-//# debugId=d23b87f6-a099-51f6-883d-d71214299997
-//# sourceMappingURL=chunk-5XKNL7LP.js.map
+//# debugId=5ce607a3-1e92-5ffe-a15a-3cb0729e7fbe
+//# sourceMappingURL=chunk-7KAKND4A.js.map
