@@ -59,7 +59,9 @@ export class HomePage {
 
     this.nachrichtenErzeugen();
 
-    setTimeout( () => { event.target.complete(); },
-                wartezeitMillisekunden ) ;
+    setTimeout(
+                () => { event.target.complete(); },
+                wartezeitMillisekunden
+              );
   }
 }
