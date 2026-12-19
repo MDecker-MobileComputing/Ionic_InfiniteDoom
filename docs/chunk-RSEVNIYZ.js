@@ -65,7 +65,7 @@ var _NachrichtenService = class _NachrichtenService {
    * Konstruktor, schreibt Anzahl der Ereignisse und Orte auf die Konsole.
    */
   constructor() {
-    this.ereignisArray = [
+    this.ARRAY_EREIGNIS = [
       "Altersarmut",
       "Amoklauf",
       "Ausgangs-Sperre",
@@ -120,7 +120,7 @@ var _NachrichtenService = class _NachrichtenService {
       "Wirtschaftskrise",
       "Vulkanausbruch"
     ];
-    this.ortArray = [
+    this.ARRAY_ORT = [
       "Baden-W\xFCrttemberg",
       "Bayern",
       "Bremen",
@@ -193,8 +193,8 @@ var _NachrichtenService = class _NachrichtenService {
       "Vereinigtes K\xF6nigreich",
       "Wei\xDFrussland"
     ];
-    console.log(`Anzahl Ereignisse: ${this.ereignisArray.length}`);
-    console.log(`Anzahl Orte      : ${this.ortArray.length}`);
+    console.log(`Anzahl Ereignisse: ${this.ARRAY_EREIGNIS.length}`);
+    console.log(`Anzahl Orte      : ${this.ARRAY_ORT.length}`);
   }
   /**
    * Erzeugt eine oder mehrere zufällige Nachrichten.
@@ -208,15 +208,28 @@ var _NachrichtenService = class _NachrichtenService {
   erzeugeNachrichten(anzahl = 1) {
     const ergebnisArray = [];
     for (let i = 0; i < anzahl; i++) {
-      const index1 = Math.floor(Math.random() * this.ereignisArray.length);
-      const zufallsEreignis = this.ereignisArray[index1];
-      const index2 = Math.floor(Math.random() * this.ortArray.length);
-      const zufallsOrt = this.ortArray[index2];
+      const zufallsEreignis = this.zufallsAuswahlAusArray(this.ARRAY_EREIGNIS);
+      const zufallsOrt = this.zufallsAuswahlAusArray(this.ARRAY_ORT);
       const nachricht = `${zufallsEreignis} in ${zufallsOrt}`;
       ergebnisArray.push(nachricht);
     }
     console.log(`${anzahl} Nachrichten erzeugt:`, anzahl);
     return ergebnisArray;
+  }
+  /**
+   * Methode liefert ein zufälliges Element aus einem Array zurück.
+   *
+   * @param array Array aus dem ein zufälliges Element ausgewählt werden soll
+   *
+   * @returns Ein zufälliges Element aus dem übergebenen Array
+   */
+  zufallsAuswahlAusArray(array) {
+    if (array.length === 0) {
+      return "";
+    }
+    ;
+    const index = Math.floor(Math.random() * array.length);
+    return array[index];
   }
 };
 _NachrichtenService.\u0275fac = function NachrichtenService_Factory(__ngFactoryType__) {
@@ -273,7 +286,7 @@ var _HomePage = class _HomePage {
    * Erzeugt weitere neue schlechte Nachrichten und fügt sie dem Member-Array hinzu
    */
   nachrichtenErzeugen() {
-    const neueNachrichten = this.nachrichtenService.erzeugeNachrichten(15);
+    const neueNachrichten = this.nachrichtenService.erzeugeNachrichten(25);
     this.nachrichtenArray.push(...neueNachrichten);
   }
   /**
@@ -421,5 +434,5 @@ var HomePageModule = _HomePageModule;
 export {
   HomePageModule
 };
-//# debugId=5ce607a3-1e92-5ffe-a15a-3cb0729e7fbe
-//# sourceMappingURL=chunk-7KAKND4A.js.map
+//# debugId=02086a42-6447-503d-bc4c-a9fe734e91e0
+//# sourceMappingURL=chunk-RSEVNIYZ.js.map

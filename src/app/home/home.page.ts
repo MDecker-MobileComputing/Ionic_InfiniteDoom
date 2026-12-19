@@ -40,7 +40,7 @@ export class HomePage {
    */
   private nachrichtenErzeugen() {
 
-    const neueNachrichten = this.nachrichtenService.erzeugeNachrichten( 15 );
+    const neueNachrichten = this.nachrichtenService.erzeugeNachrichten( 25 );
     this.nachrichtenArray.push( ... neueNachrichten ); // Spread-Operator
   }
 
